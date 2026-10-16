@@ -1,0 +1,1 @@
+import{i as e,t}from"./react-DB-4Zxce.js";import{a as n,r}from"./index-CPs_L30J.js";import{n as i,p as a,t as o}from"./landing-BkZLQNoS.js";var s=e(t()),c=n();function l(){let{user:e,isPending:t}=a(),[n,l]=(0,s.useState)(!1);return(0,s.useEffect)(()=>l(!0),[]),!n||t?(0,c.jsx)(o,{}):e?(0,c.jsx)(r,{to:`/`}):(0,c.jsx)(i,{})}export{l as component};
